@@ -6,7 +6,7 @@ import { getPrefixedDataName } from './utils.ts'
 import { createUniqueId } from 'solid-js'
 import { CalculatorPropsRegistry } from './registry.tsx'
 
-class OVCalculator {
+export class OVCalculator {
     props: CalculatorProps
     constructor(props: CalculatorProps) {
         const result = CalculatorPropsScheme.safeParse(props)
@@ -46,5 +46,3 @@ class OVCalculator {
         render(() => <Calculator {...props} />, placeNode)
     }
 }
-
-export default OVCalculator

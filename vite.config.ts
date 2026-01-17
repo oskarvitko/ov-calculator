@@ -1,16 +1,16 @@
 import { defineConfig } from 'vite'
 import solid from 'vite-plugin-solid'
-import { visualizer } from 'rollup-plugin-visualizer'
 
 export default defineConfig({
-    plugins: [solid(), visualizer()],
+    plugins: [solid()],
     build: {
+        target: 'esnext',
         minify: true,
         lib: {
-            entry: 'src/index.tsx',
+            entry: 'src/index.ts',
             name: 'OVCalculator',
             fileName: 'calculator',
-            formats: ['es', 'umd'],
+            formats: ['es'],
         },
     },
 })
